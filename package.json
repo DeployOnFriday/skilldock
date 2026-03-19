@@ -1,0 +1,37 @@
+{
+  "name": "@deployonfriday/skilldock",
+  "version": "1.3.0",
+  "description": "Install AI skills from GitHub \u2014 like npm for your AI agent",
+  "main": "src/index.js",
+  "bin": {
+    "skilldock": "./bin/skilldock.js"
+  },
+  "scripts": {
+    "test": "node bin/skilldock.js --help"
+  },
+  "keywords": [
+    "ai",
+    "skills",
+    "claude",
+    "llm",
+    "agents",
+    "skilldock"
+  ],
+  "author": "DeployOnFriday <https://github.com/DeployOnFriday>",
+  "license": "MIT",
+  "homepage": "https://github.com/DeployOnFriday/skilldock#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DeployOnFriday/skilldock.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DeployOnFriday/skilldock/issues"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.7.0",
+    "chalk": "^4.1.2",
+    "commander": "^11.0.0",
+    "extract-zip": "^2.0.1",
+    "picocolors": "^1.0.0"
+  }
+}
